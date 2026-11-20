@@ -1,6 +1,13 @@
 # Current State
 
+## Notion knowledge setup
+
+The full product suite and historical-source navigation are set up. Knowledge-only
+configuration is prepared locally; committed command/log grants remain inactive.
+See [Notion setup](notion-setup.md) for exact mappings, migration and activation status.
+
 Last updated: 2026-10-28
+
 
 ## Version And Publication
 

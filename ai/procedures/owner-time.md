@@ -2,7 +2,7 @@
 
 Run every command below from the Math Muscle Trainer repository root. AI Project Manager owns timing
 logic and persistence. Its canonical contract is
-`C:\Users\Rawr\Desktop\Codex Projects\AI Project Manager\docs\design\owner-time.md`.
+`E:\Projects\AI Project Manager\docs\design\owner-time.md`.
 If `ai-project-manager` is unavailable, the source-CLI commands below are the canonical fallback.
 Use the stable Python executable in `../command-profile.json`, set PYTHONPATH only for the command,
 and restore its previous value afterwards. Always pass the shared `--db-path` explicitly.
@@ -12,7 +12,7 @@ After confirming the Math Muscle Trainer boundary and before substantive work on
 owner-linked turn (including planning and resumed sessions), run:
 
 ```powershell
-$env:PYTHONPATH = 'C:\Users\Rawr\Desktop\Codex Projects\AI Project Manager\src'
+$env:PYTHONPATH = 'E:\Projects\AI Project Manager\src'
 & 'C:/Users/Rawr/AppData/Local/Python/pythoncore-3.14-64/python.exe' -m ai_efficiency.cli time-activity --project-root . --harness <codex-or-claude-code> --db-path 'C:\Users\Rawr\AppData\Local\AI Efficiency\telemetry.sqlite3'
 ```
 
@@ -26,14 +26,14 @@ it does not authorise repository edits, commits, pushes, portfolio writes, or de
 Owner `time out` runs only:
 
 ```powershell
-$env:PYTHONPATH = 'C:\Users\Rawr\Desktop\Codex Projects\AI Project Manager\src'
+$env:PYTHONPATH = 'E:\Projects\AI Project Manager\src'
 & 'C:/Users/Rawr/AppData/Local/Python/pythoncore-3.14-64/python.exe' -m ai_efficiency.cli time-out --project-root . --db-path 'C:\Users\Rawr\AppData\Local\AI Efficiency\telemetry.sqlite3'
 ```
 
 After successful Execute Now completion (including checks and documentation), run:
 
 ```powershell
-$env:PYTHONPATH = 'C:\Users\Rawr\Desktop\Codex Projects\AI Project Manager\src'
+$env:PYTHONPATH = 'E:\Projects\AI Project Manager\src'
 & 'C:/Users/Rawr/AppData/Local/Python/pythoncore-3.14-64/python.exe' -m ai_efficiency.cli time-complete --project-root . --workflow execute-now --outcome completed --db-path 'C:\Users\Rawr\AppData\Local\AI Efficiency\telemetry.sqlite3'
 ```
 

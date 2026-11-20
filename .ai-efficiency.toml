@@ -2,3 +2,14 @@ project_id = "math-muscle-trainer"
 project_name = "Math Muscle Trainer"
 notion_sync = true
 notion_delivery = "connector"
+
+[knowledge_reconciliation]
+version = "1.0.0"
+enabled = true
+write_log = true
+project_tags = ["Math Muscle Trainer"]
+log_project = "Math Muscle Trainer"
+shared_tags = []
+shared_areas = []
+document_paths = ["docs/product/product-direction.md", "docs/product/roadmap.md", "docs/product/idea-bank.md", "ai/open-threads.md"]
+exploration_path = "docs/product/idea-bank.md"

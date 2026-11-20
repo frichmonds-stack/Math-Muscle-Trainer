@@ -163,3 +163,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\publish-snapshot.p
 - `ai/procedures/` holds command and documentation workflows; `ai/prompts/` holds optional reusable prompts.
 - Keep entries concise. Link to code/docs by path when useful.
 - Do not duplicate the whole README, changelog, or product docs; summarize and point to them.
+
+Command-only knowledge reconciliation: when the owner says `Reconcile Notion`, load `ai-project-manager knowledge procedure --version 1.0.0` (or `python -m ai_efficiency.cli knowledge procedure --version 1.0.0`). Do not load it, query Notion or check reconciliation at session startup. Project authority and the procedure's separate grants apply.

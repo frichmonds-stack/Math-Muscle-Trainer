@@ -34,3 +34,5 @@ Use this folder for AI workflow, current implementation state, and next work. Pr
 | Place, update, or retire documentation | `procedures/documentation-write.md` | Warm |
 
 Global authorization, source-of-truth, coding, and lesson-content rules stay in `../AGENTS.md`.
+
+Notion product home, exact knowledge mappings and activation status: [notion-setup.md](notion-setup.md) (Warm; read for setup or explicit reconciliation only).

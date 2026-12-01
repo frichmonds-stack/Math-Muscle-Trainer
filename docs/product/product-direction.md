@@ -6,7 +6,7 @@ Last updated: 2026-07-11
 
 `Math Muscle Trainer` is a strength-themed arithmetic practice app for building fluency, confidence, and visible growth across addition, subtraction, multiplication, and division.
 
-The app should make regular arithmetic practice feel purposeful and motivating without depending on noisy gamification.
+The app should make regular arithmetic practice purposeful and motivating through useful learning outcomes, not engagement for its own sake. Do not add game mechanics merely as retention hooks; any game element needs a clear learner benefit. Measure success by value delivered rather than time spent.
 
 ## Target Learners
 

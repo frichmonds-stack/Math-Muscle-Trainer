@@ -1,0 +1,53 @@
+{
+  "items": {
+    "math-muscle-trainer:knowledge:40d4d8f59dad816abcf2e5a20fa22ab5": {
+      "classification": "Exploratory",
+      "delivery": "pending",
+      "destinations": {},
+      "history": [],
+      "log_page_id": null,
+      "outcome": "Shared DevTools reuse remains a cross-project research proposal. Existing local test harness is documented in tests/README.md; no shared architecture or implementation is approved.",
+      "reviewed_on": "2026-12-01T03:13:00+00:00",
+      "source_url": "https://app.notion.com/p/40d4d8f59dad816abcf2e5a20fa22ab5",
+      "source_version": "sha256-v1:6b8461966393de6782a32ab0e2304b55b0ab9486e7e8795fa5d64d345fa1f1d3",
+      "status": "Pending"
+    },
+    "math-muscle-trainer:knowledge:4234d8f59dad816ab812dfa52ff0378c": {
+      "classification": "Exploratory",
+      "delivery": "pending",
+      "destinations": {},
+      "history": [
+        {
+          "classification": "Not applicable",
+          "destinations": {},
+          "outcome": "Provisional portfolio prioritisation and commercial evidence belong in Notion; this capture establishes no product-specific technical requirement for this repository.",
+          "reviewed_on": "2026-12-01T03:13:00+00:00",
+          "source_version": "sha256-v1:c92f411268861145045e32f9f3d9ba41d88a5ae2e62a6dde87fec33315645741",
+          "status": "Not Applicable"
+        }
+      ],
+      "log_page_id": null,
+      "outcome": "Portfolio ranking and commercial evidence remain in Notion. Discoverability and search visibility are noted as unresolved and need product-specific review; this capture creates no approved implementation task.",
+      "reviewed_on": "2026-12-01T03:19:00+00:00",
+      "source_url": "https://app.notion.com/p/4234d8f59dad816ab812dfa52ff0378c",
+      "source_version": "sha256-v1:c92f411268861145045e32f9f3d9ba41d88a5ae2e62a6dde87fec33315645741",
+      "status": "Pending"
+    },
+    "math-muscle-trainer:knowledge:4234d8f59dad81c0b5f9c2d7dcf597cc": {
+      "classification": "Additional context",
+      "delivery": "pending",
+      "destinations": {
+        "docs/product/product-direction.md": "19118893bb7d531eafa670930c9a350347a87cd2fe7d139dd1dfa186ee524390"
+      },
+      "history": [],
+      "log_page_id": null,
+      "outcome": "The product direction now states the confirmed learner-value and purposeful game-element principles; company values and commercial rationale remain in Notion.",
+      "reviewed_on": "2026-12-01T03:13:00+00:00",
+      "source_url": "https://app.notion.com/p/4234d8f59dad81c0b5f9c2d7dcf597cc",
+      "source_version": "sha256-v1:7afa124e52e96606291bf3abb156a70d71fec607c76c515f31d7ddde760dae02",
+      "status": "Reconciled"
+    }
+  },
+  "project_id": "math-muscle-trainer",
+  "schema_version": 1
+}

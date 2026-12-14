@@ -1,3 +1,9 @@
+# Owner-time integration — transition
+
+This checkout no longer requests AI Project Manager timing hooks. Central runtime retirement remains pending. Do not invoke the historical commands below; retain historical timing records and imported session data.
+
+## Historical instructions — do not execute
+
 # Owner-Time Integration
 
 Run every command below from the Math Muscle Trainer repository root. AI Project Manager owns timing

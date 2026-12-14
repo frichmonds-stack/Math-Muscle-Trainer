@@ -37,7 +37,7 @@
 - updating continuity files automatically when nothing material changed
 - letting `ai/active-task.md` become a permanent backlog
 - appending chronology to the frozen `ai/session-log.md`
-- delivering Notion items without stable Sync Key reconciliation or committed opt-in
+- reading or writing Notion, which is not used (AI Project Manager ADR-0028)
 
 ## Owner Decisions That May Be Required
 

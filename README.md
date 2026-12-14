@@ -108,7 +108,7 @@ Use `docs/v*` snapshots only for significant milestones or when a preserved arch
 - `docs/design/reference/` contains visual reference boards, screenshot audit notes, and curated app screenshots for UI design work
 - `docs/product/` contains durable product direction, roadmap, and idea-bank docs
 - `docs/testing/smoke-checklist.md` contains the lightweight manual smoke-test checklist
-- `AGENTS.md` and `ai/INDEX.md` route AI-assisted work; `ai/procedures/closeout.md` defines Publish Close and the approved AI Project Manager/Notion closeout
+- `AGENTS.md` and `ai/INDEX.md` route AI-assisted work; `ai/procedures/closeout.md` defines Publish Close
 
 ## Versioning
 

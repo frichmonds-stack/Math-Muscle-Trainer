@@ -33,7 +33,8 @@ Project guidance for Codex and other AI coding sessions in this repo.
 2. Read the first relevant route in `ai/INDEX.md`; follow `ai/task-map.md` for an app area. Read current state, a task, an ADR, or a spec only when the task implicates it. `ai/session-log.md` is frozen history, never startup context.
 3. State the intended change and whether edit authorization exists before changing files.
 4. For lasting product, architecture, release, storage, design-system, or workflow decisions, add or update an ADR in `docs/decisions/`.
-5. Before substantive work on each meaningful owner-linked turn, follow `ai/procedures/owner-time.md` to automatically begin local project timing. Skip subagents, timer-only queries, and `time out` itself. Timing is permitted during planning and grants no repository edit authority.
+
+Picking up work: before choosing, open the Math Muscle Trainer page in Business HQ (`E:/Projects/Business HQ/Products/Math Muscle Trainer.md`) and check its imported work items and ideas. Items showing "Not confirmed since import" are only as current as the import of 10 December 2026; check the repository before relying on one.
 
 ## Context Tiers
 
@@ -71,7 +72,6 @@ Implementation and release scope must follow the user's explicit wording:
 | `deploy now` | `ai/procedures/deploy.md`; authority: central contract. |
 | `Chunk Plan` | Split a proposed batch into owner-selectable chunks; follow `ai/procedures/chunk-plan.md`. No edits. |
 | `Build Prompt` | Prepare a scoped prompt for another agent; follow `ai/procedures/build-prompt.md`. No edits. |
-| `time out` | Follow `ai/procedures/owner-time.md`. Stops timing only; no closeout or work-item change. |
 | `publish close` | `ai/procedures/closeout.md`; authority: central contract. |
 
 Follow the central contract for publication and deployment authority.
@@ -90,7 +90,7 @@ Follow the central contract for publication and deployment authority.
 
 - During `execute now`, run the relevant checks and update docs for what actually landed. Use `ai/procedures/documentation-write.md`: replace superseded text at its canonical home, prune finished tasks, and avoid new session summaries.
 - `publish close` verifies the completed batch, handles version and `docs/` publishing when relevant, checks the repository, commits and pushes, and reports what was actually verified. Follow `ai/procedures/closeout.md`.
-- `.ai-efficiency.toml` opts into connector-based Notion Work Queue closeout after its configuration is committed. The repository remains authoritative; Notion receives only a curated portfolio summary. Use stable keys in `ai/portfolio-identities.md` and the procedure above. Do not submit or claim Notion delivery during an ordinary local implementation turn.
+- Notion is not used (AI Project Manager ADR-0028): never write to it, and read it only when the owner asks for a specific old record. `ai/notion-setup.md` is history. Work and ideas this repository does not track are Business HQ `Work` notes, reached from `E:/Projects/Business HQ/Products/Math Muscle Trainer.md`.
 
 ## Testing And Build Instructions
 
@@ -159,9 +159,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\publish-snapshot.p
 - `ai/open-threads.md` holds unresolved decisions, not executable tasks.
 - `ai/tasks/next-actions.md` holds a small priority queue of concrete next work.
 - `ai/session-log.md` is frozen historical context; Git owns new chronology.
-- `ai/portfolio-identities.md` records only stable Notion Sync Keys for curated items.
+- `ai/portfolio-identities.md` keeps earlier Sync Keys as history.
 - `ai/procedures/` holds command and documentation workflows; `ai/prompts/` holds optional reusable prompts.
 - Keep entries concise. Link to code/docs by path when useful.
 - Do not duplicate the whole README, changelog, or product docs; summarize and point to them.
 
-Command-only knowledge reconciliation: when the owner says `Reconcile Notion`, load `ai-project-manager knowledge procedure --version 1.0.0` (or `python -m ai_efficiency.cli knowledge procedure --version 1.0.0`). Do not load it, query Notion or check reconciliation at session startup. Project authority and the procedure's separate grants apply.
+Command-only knowledge reconciliation: when the owner says `reconcile now` (or `Reconcile Notion`), follow AI Project Manager's `ai/procedures/reconcile-notion.json` and load `ai-project-manager knowledge procedure --version 1.2.0` (or `python -m ai_efficiency.cli knowledge procedure --version 1.2.0`). It reviews Business HQ Inbox notes only and never reads or writes Notion. Do not load it or check reconciliation at session startup. Project authority and the procedure's separate grants apply.

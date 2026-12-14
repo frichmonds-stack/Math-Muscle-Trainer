@@ -1,3 +1,5 @@
+History only: Notion is not used since 14 December 2026 (AI Project Manager ADR-0028).
+
 # Notion Setup
 
 Owner authorized setup and configuration on 2026-10-29 (`both execute now`).

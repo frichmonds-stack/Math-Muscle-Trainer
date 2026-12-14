@@ -1,10 +1,25 @@
 # Current State
 
-## Notion knowledge setup
+<!-- project-summary:start -->
+Goal: A strength-themed arithmetic practice web app (static HTML, CSS and JavaScript) with workouts, lessons and progress tracking.
+Position: App version v0.20.14 is merged to main (Setup and Results now fit the screen). Responsive layout work (TASK-UI-002) has Batches 2-4 still to plan or run. Lesson direction and progress communication are the main open product questions.
+Next steps:
+- Continue the responsive layout task: the remaining batches in [active-task.md](active-task.md), including Progress and Learn on phones.
+- Draft the lesson experience brief and define the learning interaction loop ([next actions](tasks/next-actions.md)).
+- Manual tablet checks of the practice keypad, portrait layout and light-mode contrast.
+Blockers:
+- Merges to main may still deploy automatically until the Cloudflare deploy-command fix is verified (TASK-DEPLOY-001).
+Decisions needed:
+- Addition lesson progression and when lesson text moves to structured data ([open threads](open-threads.md)).
+- Negative-number support and how mastery is explained ([open threads](open-threads.md)).
+- Home dashboard ambition ([open threads](open-threads.md)).
+Last real progress: 2026-10-28
+Summary date: 2026-12-14
+<!-- project-summary:end -->
 
-The full product suite and historical-source navigation are set up. Knowledge-only
-configuration is prepared locally; committed command/log grants remain inactive.
-See [Notion setup](notion-setup.md) for exact mappings, migration and activation status.
+## Notion
+
+Notion is not used (AI Project Manager ADR-0028). [Notion setup](notion-setup.md) is history.
 
 Last updated: 2026-10-28
 
@@ -42,7 +57,7 @@ Last updated: 2026-10-28
 
 - Cloud interim overlay (temporary): cloud Claude sessions load `ai/cloud-interim.md` through the `SessionStart` hook in `.claude/settings.json`; `scripts/check-repo.mjs` is the Node port of `check-repo.ps1`. Remove per the overlay's removal steps when cloud work ends.
 - Cloudflare is the only live channel, and merges to `main` still auto-deploy: `v0.20.8` (PR #2), `v0.20.11` (PR #4, `4465b4ee`, 2026-10-23) and `v0.20.13` (PR #5, `877dbd21`, 2026-10-28) all went live from the merge (the dashboard Deployments list shows source Build). The owner's Deploy-command fix (ADR-0018) is still not in place; until it is set and verified, treat any push or merge to `main` as a deployment that needs `deploy now`.
-- AI workflow documentation uses routed context and command procedures. `Normal Close` is retired; `execute now` owns local implementation and matching docs, and `Publish Close` owns release checks, Git delivery, and the approved AI Project Manager/Notion closeout. Notion delivery requires the opt-in configuration in committed HEAD.
+- AI workflow documentation uses routed context and command procedures. `Normal Close` is retired; `execute now` owns local implementation and matching docs, and `Publish Close` owns release checks, Git delivery, and closeout. Notion is not used (AI Project Manager ADR-0028).
 - Responsive layout (`TASK-UI-002`, `ai/active-task.md`): replacing the fixed 1194x834 iPad-landscape canvas with a layout that fills any screen without scrolling, plus swipeable pages on phones (ADR-0019). Batch 0 (tools, `v0.20.12`) and Batch 1 (shell, Home, Countdown, Practice, `v0.20.13`) were merged to `main` via PR #5 and are live; Batch 2 (Setup and Results, `v0.20.14`) is implemented locally and awaits `publish close`; Progress and Learn still scroll on phones and iPad portrait.
 - Highest product implementation priorities remain lesson-system direction, lesson content expansion, and clearer progress/evidence communication.
 

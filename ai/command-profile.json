@@ -4,9 +4,8 @@
   "project_id": "math-muscle-trainer",
   "project_root": "E:/Projects/Math Muscle Trainer",
   "notion": {
-    "committed_head_opt_in_required": true,
-    "identity_match_required": true,
-    "delivery_in_this_batch": false
+    "status": "retired (ADR-0028): Notion is not used since 14 December 2026; no opt-in, committed or not, enables a Notion read or write",
+    "currently_enabled": false
   },
   "telemetry": {
     "python_executable": "C:/Users/Rawr/AppData/Local/Python/pythoncore-3.14-64/python.exe",

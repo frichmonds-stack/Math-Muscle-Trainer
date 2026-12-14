@@ -7,10 +7,9 @@ authority.
 
 ## Removal (when cloud work ends)
 
-1. Run the deferred local steps listed under "Deferred To Local" below, then clear that list.
-2. In one commit, delete this file, `.claude/settings.json` (or just its `SessionStart` hook), and
+1. In one commit, delete this file, `.claude/settings.json` (or just its `SessionStart` hook), and
    the "Cloud interim overlay" line in `current-state.md`.
-3. Optionally keep `scripts/check-repo.mjs`; otherwise delete it in the same commit.
+2. Optionally keep `scripts/check-repo.mjs`; otherwise delete it in the same commit.
 
 ## What Still Applies
 
@@ -21,8 +20,7 @@ authority.
 
 ## Alterations
 
-- **Owner time:** skip `time-activity`, `time-out`, and `time-complete`. Do not claim timing began.
-  Git commit history on the cloud branch is the record of cloud work.
+- **Cloud work record:** Git commit history on the cloud branch is the record of cloud work.
 - **Repo checks:** run `node scripts/check-repo.mjs` in place of `scripts/check-repo.ps1`. It runs
   the same checks. Also run `git diff --check`. Keep the two scripts in step if checks change.
 - **Unit tests:** run `node --test tests/` for any JS change.
@@ -35,17 +33,15 @@ authority.
   the Node check.
 - **Repository root:** the cloud root is the container checkout, not the Windows path in
   `closeout.md` step 1. Confirm it with `git rev-parse --show-toplevel`.
-- **Publish close:** run steps 1, 2 and 4 of `closeout.md` (checks, docs, commit and push). Push
-  only to the session's assigned `claude/*` branch. Skip step 3 (portfolio identities) and step 5
-  (AI Project Manager and Notion); add the batch to "Deferred To Local" instead and report Notion
-  delivery as pending.
+- **Publish close:** run steps 1 to 3 of `closeout.md` (scope, checks, docs, commit and push). Push
+  only to the session's assigned `claude/*` branch. Notion is not used, so nothing is deferred for it.
 - **Deployment:** never push or merge to `main` from the cloud. Cloudflare Workers Builds runs on
   pushes to `main` and has auto-promoted (ADR-0018), so that requires `deploy now` and the owner's review.
 
-## Deferred To Local
+## Cloud Batch History
 
-Batches published from the cloud that still need portfolio identities, the AI Project Manager
-work-closeout, and Notion delivery when back on the local machine:
+Batches published from the cloud before 14 December 2026. Nothing is owed for them: Notion is not
+used (AI Project Manager ADR-0028).
 
 - 2026-10-18 `v0.20.8` cloud setup, bug fixes, CSS cleanup and stylesheet split (branch `claude/ecstatic-planck-n6rbuz`).
 - 2026-10-18 `v0.20.9` dev tools in repo, unit tests, JS split (branch `claude/ecstatic-planck-n6rbuz`).

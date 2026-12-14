@@ -1,12 +1,11 @@
 project_id = "math-muscle-trainer"
 project_name = "Math Muscle Trainer"
-notion_sync = true
-notion_delivery = "connector"
+notion_sync = false
 
 [knowledge_reconciliation]
 version = "1.0.0"
 enabled = true
-write_log = true
+write_log = false
 project_tags = ["Math Muscle Trainer"]
 log_project = "Math Muscle Trainer"
 shared_tags = []
